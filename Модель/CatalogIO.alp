@@ -1,0 +1,1646 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AnyLogicWorkspace WorkspaceVersion="1.9" AnyLogicVersion="8.9.9.202607020720" AlpVersion="8.9.9">
+	<Model>
+		<Id>1703944651268</Id>
+		<Name>CatalogIO</Name>
+		<Description>Сравнение стратегий чтения данных для страницы каталога.</Description>
+		<EngineVersion>6</EngineVersion>
+		<JavaPackageName>catalogio</JavaPackageName>
+		<ModelTimeUnit>Second</ModelTimeUnit>
+		<Folders>
+	</Folders>
+		<ActiveObjectClasses>
+			<ActiveObjectClass>
+				<Id>1703944651271</Id>
+				<Name>Main</Name>
+				<Import>import java.util.*;</Import>
+				<Generic>false</Generic>
+				<GenericParameter>
+					<Id>1703944651277</Id>
+					<Name>1703944651277</Name>
+					<GenericParameterValue Class="CodeValue">
+						<Code>T extends Agent</Code>
+					</GenericParameterValue>
+					<GenericParameterLabel>Generic parameter:</GenericParameterLabel>
+				</GenericParameter>
+				<FlowChartsUsage>ENTITY</FlowChartsUsage>
+				<SamplesToKeep>100</SamplesToKeep>
+				<LimitNumberOfArrayElements>false</LimitNumberOfArrayElements>
+				<ElementsLimitValue>100</ElementsLimitValue>
+				<MakeDefaultViewArea>true</MakeDefaultViewArea>
+				<SceneGridColor />
+				<SceneBackgroundColor>-788741</SceneBackgroundColor>
+				<EnvironmentResourceRef />
+				<EnvironmentType>NONE</EnvironmentType>
+				<EnvironmentRotationX>0</EnvironmentRotationX>
+				<EnvironmentRotationY>0</EnvironmentRotationY>
+				<EnvironmentRotationZ>0</EnvironmentRotationZ>
+				<EnvironmentIntensity>1</EnvironmentIntensity>
+				<AgentProperties>
+					<EnvironmentDefinesInitialLocation>true</EnvironmentDefinesInitialLocation>
+					<RotateAnimationTowardsMovement>true</RotateAnimationTowardsMovement>
+					<RotateAnimationVertically>false</RotateAnimationVertically>
+					<VelocityCode Class="CodeUnitValue">
+						<Code>10</Code>
+						<Unit Class="SpeedUnits">MPS</Unit>
+					</VelocityCode>
+					<PhysicalLength Class="CodeUnitValue">
+						<Code>1</Code>
+						<Unit Class="LengthUnits">METER</Unit>
+					</PhysicalLength>
+					<PhysicalWidth Class="CodeUnitValue">
+						<Code>1</Code>
+						<Unit Class="LengthUnits">METER</Unit>
+					</PhysicalWidth>
+					<PhysicalHeight Class="CodeUnitValue">
+						<Code>1</Code>
+						<Unit Class="LengthUnits">METER</Unit>
+					</PhysicalHeight>
+				</AgentProperties>
+				<EnvironmentProperties>
+					<EnableSteps>false</EnableSteps>
+					<StepDurationCode Class="CodeUnitValue">
+						<Code>1.0</Code>
+						<Unit Class="TimeUnits">SECOND</Unit>
+					</StepDurationCode>
+					<SpaceType>CONTINUOUS</SpaceType>
+					<WidthCode>1020</WidthCode>
+					<HeightCode>670</HeightCode>
+					<ZHeightCode>0</ZHeightCode>
+					<ColumnsCountCode>100</ColumnsCountCode>
+					<RowsCountCode>100</RowsCountCode>
+					<NeigborhoodType>MOORE</NeigborhoodType>
+					<LayoutType>USER_DEF</LayoutType>
+					<NetworkType>USER_DEF</NetworkType>
+					<ConnectionsPerAgentCode>2</ConnectionsPerAgentCode>
+					<ConnectionsRangeCode>50</ConnectionsRangeCode>
+					<NeighborLinkFractionCode>0.95</NeighborLinkFractionCode>
+					<MCode>10</MCode>
+				</EnvironmentProperties>
+				<DatasetsCreationProperties>
+					<AutoCreate>true</AutoCreate>
+					<Id>1703944639997</Id>
+					<OccurrenceAtTime>true</OccurrenceAtTime>
+					<OccurrenceDate>1704009600000</OccurrenceDate>
+					<OccurrenceTime Class="CodeUnitValue">
+						<Code>0</Code>
+						<Unit Class="TimeUnits">SECOND</Unit>
+					</OccurrenceTime>
+					<RecurrenceCode Class="CodeUnitValue">
+						<Code>1</Code>
+						<Unit Class="TimeUnits">SECOND</Unit>
+					</RecurrenceCode>
+				</DatasetsCreationProperties>
+				<ScaleRuler>
+					<Id>1703944651274</Id>
+					<Name>scale</Name>
+					<X>0</X>
+					<Y>-150</Y>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>false</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+					<Length>100</Length>
+					<Rotation>0</Rotation>
+					<ScaleType>BASED_ON_LENGTH</ScaleType>
+					<ModelLength>10</ModelLength>
+					<LengthUnits>METER</LengthUnits>
+					<Scale>10</Scale>
+					<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
+				</ScaleRuler>
+				<CurrentLevel>1703944651278</CurrentLevel>
+				<ConnectionsId>1703944651272</ConnectionsId>
+				<AgentLinks>
+					<AgentLink>
+						<Id>1703944651272</Id>
+						<Name>connections</Name>
+						<X>50</X>
+						<Y>-50</Y>
+						<Label>
+							<X>15</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>false</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>true</ShowLabel>
+						<HandleReceiveInConnections>false</HandleReceiveInConnections>
+						<AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
+						<AgentLinkBidirectional>true</AgentLinkBidirectional>
+						<MessageType>Object</MessageType>
+						<LineStyle>SOLID</LineStyle>
+						<LineWidth>1</LineWidth>
+						<LineColor>-16777216</LineColor>
+						<LineZOrder>UNDER_AGENTS</LineZOrder>
+						<LineArrow>NONE</LineArrow>
+						<LineArrowPosition>END</LineArrowPosition>
+					</AgentLink>
+				</AgentLinks>
+				<Events>
+					<Event>
+						<Id>1796482000100</Id>
+						<Name>dispatch</Name>
+						<X>40</X>
+						<Y>-80</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>false</PublicFlag>
+						<PresentationFlag>false</PresentationFlag>
+						<ShowLabel>true</ShowLabel>
+						<Properties TriggerType="timeout" Mode="userControls">
+							<Timeout Class="CodeUnitValue">
+								<Code>0.25</Code>
+								<Unit Class="TimeUnits">SECOND</Unit>
+							</Timeout>
+							<Rate Class="CodeUnitValue">
+								<Code>1</Code>
+								<Unit Class="RateUnits">PER_SECOND</Unit>
+							</Rate>
+							<OccurrenceAtTime>true</OccurrenceAtTime>
+							<OccurrenceDate>1680249600000</OccurrenceDate>
+							<OccurrenceTime Class="CodeUnitValue">
+								<Code>0</Code>
+								<Unit Class="TimeUnits">SECOND</Unit>
+							</OccurrenceTime>
+							<RecurrenceCode Class="CodeUnitValue">
+								<Code>1</Code>
+								<Unit Class="TimeUnits">SECOND</Unit>
+							</RecurrenceCode>
+							<Condition>false</Condition>
+						</Properties>
+						<Action>advanceDemo();</Action>
+					</Event>
+				</Events>
+				<Presentation>
+					<Level>
+						<Id>1703944651278</Id>
+						<Name>level</Name>
+						<X>0</X>
+						<Y>0</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<Z>0</Z>
+					</Level>
+					<Text>
+						<Id>1796482000101</Id>
+						<Name>caption</Name>
+						<X>40</X>
+						<Y>35</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Модель облачного каталога</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>34</Size>
+							<Style>1</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000102</Id>
+						<Name>subtitle</Name>
+						<X>42</X>
+						<Y>87</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-13020043</Color>
+						<Text>Сравнение стратегий получения названий и цен для страницы из 20 товаров</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>18</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000103</Id>
+						<Name>status</Name>
+						<X>42</X>
+						<Y>132</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-16291754</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>1</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>suiteStatus</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000104</Id>
+						<Name>matrixTitle</Name>
+						<X>42</X>
+						<Y>192</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Среднее время ответа по серии, мс</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>24</Size>
+							<Style>1</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000105</Id>
+						<Name>header0</Name>
+						<X>42</X>
+						<Y>247</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Условия</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>1</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000106</Id>
+						<Name>header1</Name>
+						<X>365</X>
+						<Y>247</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Много обращений</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>1</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000107</Id>
+						<Name>header2</Name>
+						<X>565</X>
+						<Y>247</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Излишняя выборка</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>1</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000108</Id>
+						<Name>header3</Name>
+						<X>770</X>
+						<Y>247</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Целевая выборка</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>1</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000109</Id>
+						<Name>row0</Name>
+						<X>42</X>
+						<Y>287</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Базовый сценарий</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000110</Id>
+						<Name>value0_0</Name>
+						<X>367</X>
+						<Y>287</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(0, 0)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000111</Id>
+						<Name>value0_1</Name>
+						<X>567</X>
+						<Y>287</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(0, 1)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000112</Id>
+						<Name>value0_2</Name>
+						<X>772</X>
+						<Y>287</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(0, 2)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000113</Id>
+						<Name>row1</Name>
+						<X>42</X>
+						<Y>321</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Поток 3 страницы/с</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000114</Id>
+						<Name>value1_0</Name>
+						<X>367</X>
+						<Y>321</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(1, 0)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000115</Id>
+						<Name>value1_1</Name>
+						<X>567</X>
+						<Y>321</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(1, 1)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000116</Id>
+						<Name>value1_2</Name>
+						<X>772</X>
+						<Y>321</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(1, 2)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000117</Id>
+						<Name>row2</Name>
+						<X>42</X>
+						<Y>355</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Поток 24 страницы/с</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000118</Id>
+						<Name>value2_0</Name>
+						<X>367</X>
+						<Y>355</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(2, 0)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000119</Id>
+						<Name>value2_1</Name>
+						<X>567</X>
+						<Y>355</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(2, 1)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000120</Id>
+						<Name>value2_2</Name>
+						<X>772</X>
+						<Y>355</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(2, 2)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000121</Id>
+						<Name>row3</Name>
+						<X>42</X>
+						<Y>389</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Каталог 100 товаров</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000122</Id>
+						<Name>value3_0</Name>
+						<X>367</X>
+						<Y>389</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(3, 0)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000123</Id>
+						<Name>value3_1</Name>
+						<X>567</X>
+						<Y>389</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(3, 1)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000124</Id>
+						<Name>value3_2</Name>
+						<X>772</X>
+						<Y>389</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(3, 2)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000125</Id>
+						<Name>row4</Name>
+						<X>42</X>
+						<Y>423</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Каталог 1250 товаров</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000126</Id>
+						<Name>value4_0</Name>
+						<X>367</X>
+						<Y>423</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(4, 0)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000127</Id>
+						<Name>value4_1</Name>
+						<X>567</X>
+						<Y>423</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(4, 1)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000128</Id>
+						<Name>value4_2</Name>
+						<X>772</X>
+						<Y>423</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(4, 2)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000129</Id>
+						<Name>row5</Name>
+						<X>42</X>
+						<Y>457</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Задержка 1 мс</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000130</Id>
+						<Name>value5_0</Name>
+						<X>367</X>
+						<Y>457</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(5, 0)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000131</Id>
+						<Name>value5_1</Name>
+						<X>567</X>
+						<Y>457</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(5, 1)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000132</Id>
+						<Name>value5_2</Name>
+						<X>772</X>
+						<Y>457</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(5, 2)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000133</Id>
+						<Name>row6</Name>
+						<X>42</X>
+						<Y>491</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Задержка 12 мс</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000134</Id>
+						<Name>value6_0</Name>
+						<X>367</X>
+						<Y>491</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(6, 0)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000135</Id>
+						<Name>value6_1</Name>
+						<X>567</X>
+						<Y>491</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(6, 1)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000136</Id>
+						<Name>value6_2</Name>
+						<X>772</X>
+						<Y>491</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>cell(6, 2)</TextCode>
+					</Text>
+					<Text>
+						<Id>1796482000137</Id>
+						<Name>demoTitle</Name>
+						<X>42</X>
+						<Y>553</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-15456189</Color>
+						<Text>Демонстрационный прогон в виртуальном времени</Text>
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>21</Size>
+							<Style>1</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+					</Text>
+					<Text>
+						<Id>1796482000138</Id>
+						<Name>demoStatus</Name>
+						<X>42</X>
+						<Y>590</Y>
+						<Label>
+							<X>10</X>
+							<Y>0</Y>
+						</Label>
+						<PublicFlag>true</PublicFlag>
+						<PresentationFlag>true</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
+						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+						<EmbeddedIcon>false</EmbeddedIcon>
+						<Z>0</Z>
+						<Rotation>0.0</Rotation>
+						<Color>-16291754</Color>
+						<Text />
+						<Font>
+							<Name>SansSerif</Name>
+							<Size>17</Size>
+							<Style>0</Style>
+						</Font>
+						<Alignment>LEFT</Alignment>
+						<TextCode>nativeStatus</TextCode>
+					</Text>
+				</Presentation>
+				<StartupCode>initializeStudy();</StartupCode>
+				<AdditionalClassCode>
+CatalogStudy.Run[] demo;
+final String[] russianModes = {"Много обращений", "Излишняя выборка", "Целевая выборка"};
+String suiteStatus = "Подготовка серии";
+String nativeStatus = "Инициализация";
+String fingerprint = "";
+String batchCsv = "";
+final String[][] summaryCells = new String[7][3];
+
+void initializeStudy() {
+    CatalogStudy.verify();
+    batchCsv = CatalogStudy.batch();
+    try {
+        byte[] digest = java.security.MessageDigest.getInstance("SHA-256")
+            .digest(batchCsv.getBytes(java.nio.charset.StandardCharsets.UTF_8));
+        fingerprint = java.util.HexFormat.of().formatHex(digest);
+    } catch (java.security.NoSuchAlgorithmException ex) {
+        throw new IllegalStateException(ex);
+    }
+    double[][] totals = new double[7][3];
+    String[] lines = batchCsv.split("\\R");
+    for (int i = 1; i &lt; lines.length; i++) {
+        String[] parts = lines[i].split(",");
+        int group = (i - 1) / 60;
+        int mode = CatalogStudy.Mode.valueOf(parts[6]).ordinal();
+        totals[group][mode] += Double.parseDouble(parts[7]);
+    }
+    for (int group = 0; group &lt; 7; group++) {
+        for (int mode = 0; mode &lt; 3; mode++) {
+            summaryCells[group][mode] = String.format(java.util.Locale.forLanguageTag("ru-RU"),
+                "%.2f", totals[group][mode] / CatalogStudy.REPLICATIONS);
+        }
+    }
+    suiteStatus = "420 прогонов завершено  /  аналитическая проверка пройдена";
+    traceln("CATALOGIO_BATCH_ROWS=" + (lines.length - 1) + " SHA256=" + fingerprint);
+    CatalogStudy.Scenario base = CatalogStudy.DESIGN[0];
+    CatalogStudy.Mode[] modes = CatalogStudy.Mode.values();
+    double[] stream = CatalogStudy.arrivals(100, base.rate(), 120601);
+    demo = new CatalogStudy.Run[modes.length];
+    for (int i = 0; i &lt; modes.length; i++) {
+        demo[i] = new CatalogStudy.Run(base, modes[i], stream, 0);
+    }
+    advanceDemo();
+}
+
+void advanceDemo() {
+    double now = time() * 1000;
+    double next = Double.POSITIVE_INFINITY;
+    for (CatalogStudy.Run run : demo) {
+        while (run.nextTime() &lt;= now + 1e-8) run.step();
+        next = Math.min(next, run.nextTime());
+    }
+    nativeStatus = "Завершено страниц из 100   " + demo[0].completed + "  /  "
+        + demo[1].completed + "  /  " + demo[2].completed;
+    if (Double.isFinite(next)) {
+        dispatch.restartTo(next / 1000.0);
+    } else {
+        for (CatalogStudy.Run run : demo) run.result();
+        traceln("CATALOGIO_NATIVE_PASS: " + nativeStatus);
+        try {
+            java.nio.file.Path export = java.nio.file.Path.of("CatalogIO-runs.csv").toAbsolutePath();
+            java.nio.file.Files.writeString(export, batchCsv);
+            traceln("CATALOGIO_CSV=" + export);
+        } catch (java.io.IOException ex) {
+            traceln("Не удалось сохранить CSV: " + ex.getMessage());
+        }
+    }
+}
+
+String cell(int row, int column) {
+    String value = summaryCells[row][column];
+    return value == null ? "—" : value;
+}
+
+static final class CatalogStudy {
+    static final int PAGE = 20;
+    static final int WORKERS = 4;
+    static final int HEADER = 96;
+    static final int FULL_ROW = 640;
+    static final double BANDWIDTH = 10_000; // bytes/ms
+    static final int WARMUP = 250;
+    static final int MEASURED = 1500;
+    static final int REPLICATIONS = 20;
+
+    enum Mode {
+        CHATTY, WIDE, TARGETED;
+
+        int calls() {
+            return this == CHATTY ? PAGE + 1 : 1;
+        }
+
+        int bytes(int rows, int call) {
+            return switch (this) {
+                case CHATTY -&gt; HEADER + (call == 0 ? PAGE * 48 : 16);
+                case WIDE -&gt; HEADER + rows * FULL_ROW;
+                case TARGETED -&gt; HEADER + PAGE * 64;
+            };
+        }
+
+        long bytesPerPage(int rows) {
+            long total = 0;
+            for (int call = 0; call &lt; calls(); call++) total += bytes(rows, call);
+            return total;
+        }
+    }
+
+    record Scenario(String id, double rate, int rows, double rtt) {}
+
+    static final Scenario[] DESIGN = {
+        new Scenario("base", 12, 500, 4),
+        new Scenario("rate_low", 3, 500, 4),
+        new Scenario("rate_high", 24, 500, 4),
+        new Scenario("rows_low", 12, 100, 4),
+        new Scenario("rows_high", 12, 1250, 4),
+        new Scenario("rtt_low", 12, 500, 1),
+        new Scenario("rtt_high", 12, 500, 12)
+    };
+
+    static double[] arrivals(int size, double rate, long seed) {
+        Random random = new Random(seed);
+        double[] times = new double[size];
+        double now = 0;
+        for (int i = 0; i &lt; size; i++) {
+            now -= 1000.0 / rate * Math.log1p(-random.nextDouble());
+            times[i] = now;
+        }
+        return times;
+    }
+
+    static double dbService(int bytes) {
+        return 0.25 + 0.000015 * bytes;
+    }
+
+    enum Stage { ARRIVAL, DB_DONE, LINK_READY, LINK_DONE }
+
+    static final class PageRequest {
+        final int index;
+        int call;
+        int bytes;
+        double enteredQueue;
+
+        PageRequest(int index) {
+            this.index = index;
+        }
+    }
+
+    record Step(double at, long order, Stage stage, PageRequest request) {}
+
+    record Result(double mean, double p95, double queueDb, double queueLink,
+                  double calls, double bytes) {}
+
+    static final class Run {
+        final Scenario scenario;
+        final Mode mode;
+        final double[] arrivals;
+        final int warmup;
+        final double[] durations;
+        final PriorityQueue&lt;Step&gt; calendar = new PriorityQueue&lt;&gt;(
+            Comparator.comparingDouble(Step::at).thenComparingLong(Step::order));
+        final ArrayDeque&lt;PageRequest&gt; dbQueue = new ArrayDeque&lt;&gt;();
+        final ArrayDeque&lt;PageRequest&gt; linkQueue = new ArrayDeque&lt;&gt;();
+        long order;
+        int busyDb;
+        boolean busyLink;
+        int completed;
+        long calls;
+        long bytes;
+        double waitDb;
+        double waitLink;
+
+        Run(Scenario scenario, Mode mode, double[] arrivals, int warmup) {
+            this.scenario = scenario;
+            this.mode = mode;
+            this.arrivals = arrivals;
+            this.warmup = warmup;
+            durations = new double[arrivals.length - warmup];
+            schedule(arrivals[0], Stage.ARRIVAL, new PageRequest(0));
+        }
+
+        void schedule(double at, Stage stage, PageRequest request) {
+            calendar.add(new Step(at, order++, stage, request));
+        }
+
+        double nextTime() {
+            return calendar.isEmpty() ? Double.POSITIVE_INFINITY : calendar.element().at();
+        }
+
+        void requestDb(double now, PageRequest request) {
+            request.bytes = mode.bytes(scenario.rows(), request.call);
+            request.enteredQueue = now;
+            dbQueue.addLast(request);
+            if (request.index &gt;= warmup) {
+                calls++;
+                bytes += request.bytes;
+            }
+            startDb(now);
+        }
+
+        void startDb(double now) {
+            while (busyDb &lt; WORKERS &amp;&amp; !dbQueue.isEmpty()) {
+                PageRequest request = dbQueue.removeFirst();
+                if (request.index &gt;= warmup) waitDb += now - request.enteredQueue;
+                busyDb++;
+                schedule(now + dbService(request.bytes), Stage.DB_DONE, request);
+            }
+        }
+
+        void startLink(double now) {
+            if (busyLink || linkQueue.isEmpty()) return;
+            PageRequest request = linkQueue.removeFirst();
+            if (request.index &gt;= warmup) waitLink += now - request.enteredQueue;
+            busyLink = true;
+            schedule(now + request.bytes / BANDWIDTH, Stage.LINK_DONE, request);
+        }
+
+        void step() {
+            Step event = calendar.remove();
+            double now = event.at();
+            PageRequest request = event.request();
+            switch (event.stage()) {
+                case ARRIVAL -&gt; {
+                    int next = request.index + 1;
+                    if (next &lt; arrivals.length) {
+                        schedule(arrivals[next], Stage.ARRIVAL, new PageRequest(next));
+                    }
+                    requestDb(now, request);
+                }
+                case DB_DONE -&gt; {
+                    busyDb--;
+                    startDb(now);
+                    schedule(now + scenario.rtt(), Stage.LINK_READY, request);
+                }
+                case LINK_READY -&gt; {
+                    request.enteredQueue = now;
+                    linkQueue.addLast(request);
+                    startLink(now);
+                }
+                case LINK_DONE -&gt; {
+                    busyLink = false;
+                    startLink(now);
+                    request.call++;
+                    if (request.call &lt; mode.calls()) {
+                        requestDb(now, request);
+                    } else {
+                        completed++;
+                        if (request.index &gt;= warmup) {
+                            durations[request.index - warmup] = now - arrivals[request.index];
+                        }
+                    }
+                }
+            }
+        }
+
+        Result result() {
+            int count = durations.length;
+            if (completed != arrivals.length || busyDb != 0 || busyLink ||
+                !calendar.isEmpty() || !dbQueue.isEmpty() || !linkQueue.isEmpty() ||
+                calls != (long) count * mode.calls() ||
+                bytes != count * mode.bytesPerPage(scenario.rows())) {
+                throw new IllegalStateException("Нарушен баланс заявок, обращений или трафика");
+            }
+            double[] ordered = durations.clone();
+            Arrays.sort(ordered);
+            return new Result(Arrays.stream(ordered).average().orElseThrow(),
+                ordered[(int) Math.ceil(0.95 * count) - 1], waitDb / count, waitLink / count,
+                (double) calls / count, (double) bytes / count);
+        }
+
+        Result finish() {
+            while (!calendar.isEmpty()) step();
+            return result();
+        }
+    }
+
+    static String verify() {
+        Scenario base = DESIGN[0];
+        StringBuilder text = new StringBuilder("mode,analytical_ms,simulated_ms,absolute_error_ms\n");
+        long[] bytes = {3296, 320096, 1376};
+        for (Mode mode : Mode.values()) {
+            long expectedBytes = bytes[mode.ordinal()];
+            double expected = mode.calls() * (base.rtt() + 0.25) + expectedBytes * 0.000115;
+            Result result = new Run(base, mode, new double[] {0}, 0).finish();
+            double error = Math.abs(expected - result.mean());
+            if (error &gt; 1e-9 || expectedBytes != result.bytes()) {
+                throw new IllegalStateException("Аналитическая проверка: " + mode);
+            }
+            text.append(String.format(Locale.ROOT, "%s,%.8f,%.8f,%.12f%n",
+                mode, expected, result.mean(), error));
+        }
+        Run burst = new Run(base, Mode.TARGETED, new double[] {0, 0, 0, 0, 0}, 0);
+        burst.finish();
+        double service = 0.25 + 1376 * 0.000015;
+        double link = 1376.0 / BANDWIDTH;
+        for (int i = 0; i &lt; 5; i++) {
+            double expected = 4 + service + (i + 1) * link;
+            if (Math.abs(burst.durations[i] - expected) &gt; 1e-9) {
+                throw new IllegalStateException("Проверка очередности обслуживания");
+            }
+        }
+        if (Math.abs(burst.waitDb - service) &gt; 1e-9) {
+            throw new IllegalStateException("Проверка очереди БД");
+        }
+        return text.toString();
+    }
+
+    static String batch() {
+        StringBuilder csv = new StringBuilder(
+            "scenario,rate_per_s,catalog_rows,rtt_ms,replication,seed,mode,mean_ms,p95_ms," +
+            "mean_wait_db_ms,mean_wait_link_ms,calls_per_page,bytes_per_page\n");
+        for (Scenario scenario : DESIGN) {
+            for (int i = 1; i &lt;= REPLICATIONS; i++) {
+                long seed = 120600L + i;
+                double[] stream = arrivals(WARMUP + MEASURED, scenario.rate(), seed);
+                for (Mode mode : Mode.values()) {
+                    Result result = new Run(scenario, mode, stream, WARMUP).finish();
+                    csv.append(String.format(Locale.ROOT,
+                        "%s,%.0f,%d,%.0f,%d,%d,%s,%.8f,%.8f,%.8f,%.8f,%.0f,%.0f%n",
+                        scenario.id(), scenario.rate(), scenario.rows(), scenario.rtt(), i, seed, mode,
+                        result.mean(), result.p95(), result.queueDb(), result.queueLink(),
+                        result.calls(), result.bytes()));
+                }
+            }
+        }
+        return csv.toString();
+    }
+
+    public static void main(String[] args) throws java.io.IOException {
+        if (args.length != 1) throw new IllegalArgumentException("Укажи папку для результатов");
+        java.nio.file.Path folder = java.nio.file.Path.of(args[0]);
+        java.nio.file.Files.createDirectories(folder);
+        java.nio.file.Files.writeString(folder.resolve("verification.csv"), verify());
+        java.nio.file.Files.writeString(folder.resolve("runs.csv"), batch());
+    }
+}
+</AdditionalClassCode>
+			</ActiveObjectClass>
+		</ActiveObjectClasses>
+		<DifferentialEquationsMethod>EULER</DifferentialEquationsMethod>
+		<MixedEquationsMethod>RK45_NEWTON</MixedEquationsMethod>
+		<AlgebraicEquationsMethod>MODIFIED_NEWTON</AlgebraicEquationsMethod>
+		<AbsoluteAccuracy>1.0E-5</AbsoluteAccuracy>
+		<FixedTimeStep>0.001</FixedTimeStep>
+		<RelativeAccuracy>1.0E-5</RelativeAccuracy>
+		<TimeAccuracy>1.0E-5</TimeAccuracy>
+		<Frame>
+			<Id>1703944639998</Id>
+			<Width>1020</Width>
+			<Height>670</Height>
+		</Frame>
+		<Database>
+			<Id>1703944639996</Id>
+			<Logging>false</Logging>
+			<AutoExport>false</AutoExport>
+			<ShutdownCompact>false</ShutdownCompact>
+			<ImportSettings />
+			<ExportSettings>
+		</ExportSettings>
+		</Database>
+		<RunConfiguration ActiveObjectClassId="1703944651271">
+			<Id>1703944651283</Id>
+			<Name>RunConfiguration</Name>
+			<MaximumMemory>512</MaximumMemory>
+			<ModelTimeProperties>
+				<StopOption>Stop at specified time</StopOption>
+				<InitialDate>1703894400000</InitialDate>
+				<InitialTime>0.0</InitialTime>
+				<FinalDate>1706572800000</FinalDate>
+				<FinalTime>100.0</FinalTime>
+			</ModelTimeProperties>
+			<AnimationProperties>
+				<StopNever>true</StopNever>
+				<ExecutionMode>realTimeScaled</ExecutionMode>
+				<RealTimeScale>1.0</RealTimeScale>
+				<EnableZoomAndPanning>true</EnableZoomAndPanning>
+				<EnableDeveloperPanel>false</EnableDeveloperPanel>
+				<ShowDeveloperPanelOnStart>false</ShowDeveloperPanelOnStart>
+			</AnimationProperties>
+			<Inputs />
+			<Outputs />
+		</RunConfiguration>
+		<Experiments>
+			<SimulationExperiment ActiveObjectClassId="1703944651271">
+				<Id>1703944651280</Id>
+				<Name>Simulation</Name>
+				<Description>Базовая демонстрация и серия из 420 прогонов.</Description>
+				<CommandLineArguments />
+				<MaximumMemory>512</MaximumMemory>
+				<RandomNumberGenerationType>fixedSeed</RandomNumberGenerationType>
+				<CustomGeneratorCode>new Random()</CustomGeneratorCode>
+				<SeedValue>1</SeedValue>
+				<SelectionModeForSimultaneousEvents>LIFO</SelectionModeForSimultaneousEvents>
+				<VmArgs />
+				<LoadRootFromSnapshot>false</LoadRootFromSnapshot>
+				<Presentation />
+				<Parameters />
+				<PresentationProperties>
+					<EnableZoomAndPanning>false</EnableZoomAndPanning>
+					<ExecutionMode>virtualTime</ExecutionMode>
+					<Title>Каталог | Сравнение стратегий выборки</Title>
+					<EnableDeveloperPanel>false</EnableDeveloperPanel>
+					<ShowDeveloperPanelOnStart>false</ShowDeveloperPanelOnStart>
+					<RealTimeScale>1.0</RealTimeScale>
+				</PresentationProperties>
+				<ModelTimeProperties>
+					<StopOption>Stop at specified time</StopOption>
+					<InitialDate>1703894400000</InitialDate>
+					<InitialTime>0.0</InitialTime>
+					<FinalDate>1706572800000</FinalDate>
+					<FinalTime>20.0</FinalTime>
+				</ModelTimeProperties>
+				<BypassInitialScreen>true</BypassInitialScreen>
+			</SimulationExperiment>
+		</Experiments>
+		<ModelResources />
+	</Model>
+	<ConvertersApplied>
+		<Uuid>9f7858c9-b2c8-4ead-9244-fd08833f642b</Uuid>
+		<Uuid>404652e6-561a-404c-aab2-ab7415f40ef5</Uuid>
+		<Uuid>6fd6cd57-6dfe-4fc6-be0b-c74065351957</Uuid>
+		<Uuid>3325dc48-3ad4-41e3-836f-dfd0e98fe1ed</Uuid>
+		<Uuid>bb27038a-0f3a-48bb-b235-4a44066a14aa</Uuid>
+		<Uuid>3f69ef3d-706e-41a6-8af0-11658c5eef68</Uuid>
+		<Uuid>3f6fe405-e047-4304-91d6-6eee206d1106</Uuid>
+		<Uuid>820d2b51-5b4a-48e7-b0b6-e46418e3c0f2</Uuid>
+		<Uuid>630818fa-8975-4b70-976f-03180dce01db</Uuid>
+		<Uuid>7c7e471c-004e-495e-a4ad-d840620ab38e</Uuid>
+		<Uuid>3e38ff63-1f70-4ec0-b42c-e879b146785d</Uuid>
+		<Uuid>b1eb86e4-14b3-405c-8257-56b80f1b485d</Uuid>
+		<Uuid>d55f9fb6-86bb-45ea-9db1-79cecfa0ce91</Uuid>
+		<Uuid>ab77aafd-8f02-4354-b789-928d45b1f73c</Uuid>
+		<Uuid>e4f14fd7-1c4a-42e9-b91d-db2415f475db</Uuid>
+		<Uuid>6d208120-6c7a-45a6-b411-402f18890d9b</Uuid>
+		<Uuid>1816cdd0-177c-4973-9e88-dd8b95318556</Uuid>
+		<Uuid>5c23f62f-06dc-46ad-8ead-688ec434e3e5</Uuid>
+		<Uuid>5c7d7990-3f35-41eb-ae16-d0c16098acc6</Uuid>
+		<Uuid>02a16c52-a834-4f30-b6af-a6aee51a294e</Uuid>
+		<Uuid>f0988929-2718-4984-a1b6-c1f2ce152f1f</Uuid>
+		<Uuid>1c9d9cfe-ea2b-43f9-8f62-dc31d8ed3ae1</Uuid>
+		<Uuid>34cb742a-8ba4-47a7-87e6-f2685fe69e97</Uuid>
+		<Uuid>4fe10751-c399-4752-94b7-30113ad45070</Uuid>
+		<Uuid>c13fe5ac-6466-446e-886a-12df1431b1eb</Uuid>
+		<Uuid>714f9ca2-426e-4bff-8569-2d18f58fdcf8</Uuid>
+		<Uuid>045aeb5f-1087-4ac7-9702-a49404e7f7e8</Uuid>
+		<Uuid>840e9a0a-de98-4b7d-a172-f9bbda2d6b98</Uuid>
+		<Uuid>e342358b-75ed-4812-9376-6043fb6cb473</Uuid>
+		<Uuid>f3d5ccdc-1bb3-466f-871d-f6b92a26cbb4</Uuid>
+		<Uuid>59acb6fb-561c-4038-b722-a596a748b3c7</Uuid>
+		<Uuid>be7e6726-05c0-4228-821d-a8df91aeb5bc</Uuid>
+		<Uuid>df4a6a60-9ce8-4c6c-91c0-ad5a5d732259</Uuid>
+		<Uuid>47491eb9-4606-42bd-8399-125a2b95fded</Uuid>
+		<Uuid>9b2d1306-5d19-439a-8f2c-b144dd7e22fa</Uuid>
+		<Uuid>ef421152-8732-4f97-9acb-c8e9a6890d5e</Uuid>
+		<Uuid>d48f8080-25b1-44f5-8322-7bf2712ff974</Uuid>
+		<Uuid>6c4de826-daad-4cd4-b703-51dfe803e822</Uuid>
+		<Uuid>01af22d6-6889-4e98-a3df-e6eddc40fc92</Uuid>
+		<Uuid>ea3b3dbe-cca2-4bde-957b-feaef7e18789</Uuid>
+		<Uuid>e737c8c6-b526-4f88-b89e-554e205b0614</Uuid>
+		<Uuid>efd24e87-d7f7-425f-9cb0-3ee17c7b2116</Uuid>
+		<Uuid>a62607e6-047e-4910-a1ec-5426bf9283b5</Uuid>
+		<Uuid>64dceb5b-de05-47c7-8e40-e9b293e80d75</Uuid>
+		<Uuid>8d51c652-6aee-4de8-ba03-47b289a13ec5</Uuid>
+		<Uuid>51d7b5ce-5664-4750-b1a0-fabcdc31e49a</Uuid>
+		<Uuid>6522e3af-aa9e-421c-b667-e11db73cd8ca</Uuid>
+		<Uuid>9ac073a0-7abf-4dff-826f-9c44d4780590</Uuid>
+		<Uuid>2da9c21c-adc7-405a-a36e-46fbd9dfcd42</Uuid>
+		<Uuid>fe4d1053-9c84-4221-bac7-cb489a7064ff</Uuid>
+		<Uuid>1f005f88-e6d7-4bdc-81fa-3acf4c89cf64</Uuid>
+		<Uuid>42dc5a7c-d7b1-4653-92b9-9359b46cc2d4</Uuid>
+		<Uuid>e25721a9-34f9-479c-a4c3-31f5ec9e117d</Uuid>
+		<Uuid>506d1de3-06df-4131-9e88-e43f1768e3d8</Uuid>
+		<Uuid>e6625695-25a2-43d0-9056-1e9a1a594b1e</Uuid>
+		<Uuid>91990287-4edf-4e38-aa6c-66d0e906807b</Uuid>
+		<Uuid>2216cdd0-177c-5678-9e88-dd8b95312234</Uuid>
+		<Uuid>1737c8c6-b526-4dd8-589e-ee4e205b06f4</Uuid>
+		<Uuid>6a43bef6-8b70-4253-a828-82c3ab399655</Uuid>
+		<Uuid>0a27038a-0f3a-48bb-b235-4a44066a1402</Uuid>
+		<Uuid>0a9ec2c3-5e18-4c0a-a183-fd86d9d9a08b</Uuid>
+		<Uuid>2216cdd0-177c-5678-9e88-dd8b95313334</Uuid>
+		<Uuid>2216cdd0-177c-5678-9e88-dd8b95313335</Uuid>
+	</ConvertersApplied>
+</AnyLogicWorkspace>
